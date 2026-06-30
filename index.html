@@ -1,85 +1,236 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title >Free Plagarism Checker</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-      origin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="icon" type="image/png" href="image.png" />
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body >
+<html lang="en">
+<head>
+  <!-- Basic HTML Setup DO NOT REMOVE IT WILL COLLAPES MOBILE VIEW -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liybie Paragatos | Aspiring Full Stack Developer</title>
 
-<header>
-    <div id="navbar" rel="stylesheet" href="./style.css">
-      <a href="index.html" id="logo"><img class="img55"  src="Logo.png"></a> 
-      <div id="navbar-right">
-        <a class="active" href="index.html">Home</a>
-        <a href="index.html">Contact</a>
-        <a href="index.html">Services</a>
-        <a href="index.html">About us</a>
+  <!-- SEO -->
+  <meta name="description" content="Portfolio of Liybie R. Paragatos, an aspiring full stack developer and BSIT student specializing in mobile and web application development." />
+  <meta name="author" content="Liybie R. Paragatos" />
+  <meta name="theme-color" content="#070829" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Liybie Paragatos | Aspiring Full Stack Developer" />
+  <meta property="og:description" content="Portfolio of Liybie R. Paragatos, an aspiring full stack developer and BSIT student." />
+  <meta property="og:image" content="./assests/myPhoto.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./assests/lplogo.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/index.css" />
+</head>
+
+<body>
+  <!-- ==== Skip Link (accessibility) ==== -->
+  <a href="#about-me" class="skip-link">Skip to content</a>
+
+  <!-- ==== Preloader ==== -->
+  <div id="preloader">
+    <div class="loader-container">
+      <img src="./assests/lplogo.png" alt="Logo" class="loader-logo">
+      <div class="loader-ring"></div>
+    </div>
+  </div>
+
+  <!-- ==== Aurora Background ==== -->
+  <div class="aurora"></div>
+
+  <!-- ==== Banner/Navbar Section ==== -->
+  <header class="banner">
+    <div class="logo">
+      <a href="#about-me" aria-label="Back to top">
+        <img src="./assests/lplogo.png" alt="Liybie Paragatos logo" />
+      </a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+
+    <nav class="links" id="nav-links" aria-label="Primary">
+      <a href="#about-me" class="link-about-me">About Me</a>
+      <a href="#portfolio" class="link-portfolio">Education &amp; Experiences</a>
+      <a href="#projects-list" class="link-experience">Projects</a>
+    </nav>
+  </header>
+
+  <!-- ==== Main Content Wrapper ==== -->
+  <main class="form-wrapper">
+
+    <!-- ==== About Me Section ==== -->
+    <section id="about-me" class="section about-layout reveal">
+      <div class="about-photo">
+        <img src="./assests/myPhoto.png" alt="Portrait of Liybie Paragatos" />
       </div>
-    </div>
-  <header>
-    <table>
 
-      <tr>
-        <th> ‎ </th>
-      </tr>
-      <tr>
-        <th> ‎  </th>
-      </tr>
-      <tr>
-        <th>‎  </th>
-      </tr>
-      <tr>
-        <th> ‎ </th>
-      </tr>
-      
-      
-    </table>
-    <h1>Free Plagarism Checker</h1>
-    <div id="inputContainer">
-      <textarea id="inputText" rows="10" placeholder="Enter text to check..."></textarea>
-      <button class="floating-button" id="clearButton" onclick="clearTextArea()"><i class="fas fa-times"></i></button>
-      <button class="floating-button" id="pasteButton" style="right: 60px"><i class="fas fa-paste"></i></button>
-    </div>
-    <button id="checkButton" type="button" class="button" onclick="checkPlagiarism()">
-      <span class="button__text">Check plagiarism</span>
-    </button>
+      <div class="about-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Liybie Paragatos</h1>
 
-    <table>
-
-      <table>
-
-        <tr>
-        
-
-    <div id="Container1">
-    <div id="result"></div>
-    <div id="errorModal" class="modal">
-      <div class="modal-content">
-        <div class="modal-header">
-          <span class="close" onclick="closeModal()">&times;</span>
-          <h2>Error</h2>
+        <div class="typewriter-container">
+          <span class="typewriter-text" id="typewriter"></span>
         </div>
-        <div id="errorText" class="modal-body"></div>
-      </div>
-    </div>
-  
-  
-  </tr>
-      
-      
-</table>
-      
 
-    <footer class="site-footer"></footer>
-    <script src="./script.js"></script>
-   
-  </body>
+        <p class="hero-bio">
+          A BSIT student passionate about building clean, user-friendly web and mobile
+          applications &mdash; from backend logic to thoughtful UI/UX.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects-list" class="btn btn-primary">View My Work</a>
+          <a href="mailto:paragatosliybie@gmail.com" class="btn btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/liybie-paragatos-0a14b32b9/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <img src="./assests/linkedin.png" alt="" />
+          </a>
+          <a href="mailto:paragatosliybie@gmail.com" aria-label="Email">
+            <img src="./assests/email.png" alt="" />
+          </a>
+          <a href="https://github.com/Liybie" target="_blank" rel="noopener" aria-label="GitHub">
+            <img src="./assests/github.png" alt="" />
+          </a>
+          <a href="https://www.facebook.com/Liybie.Paragatos.R" target="_blank" rel="noopener" aria-label="Facebook">
+            <img src="./assests/facebook.png" alt="" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== Portfolio Section (Education & Experience) ==== -->
+    <section id="portfolio" class="section reveal">
+      <div class="timeline">
+
+        <div class="timeline-separator reveal">Educational Background</div>
+
+        <div class="timeline-block reveal">
+          <div class="timeline-content">
+            <h3>Senior High School</h3>
+            <p><strong>School:</strong> Jesus Dela Peña National High School</p>
+            <p><strong>Strand:</strong> TVL-Programming</p>
+            <p><strong>Skills Learned:</strong> HTML, CSS, VB.NET, Python, MySQL</p>
+            <span class="timeline-date">2022 – 2024</span>
+          </div>
+        </div>
+
+        <div class="timeline-block reveal">
+          <div class="timeline-content">
+            <h3>College</h3>
+            <p><strong>School:</strong> National University Manila</p>
+            <p><strong>Course:</strong> BSIT – Mobile and Web Application</p>
+            <p><strong>Skills Learned:</strong> Java, JavaScript, UI/UX, OOP</p>
+            <span class="timeline-date">2024 – Present</span>
+          </div>
+        </div>
+
+        <div class="timeline-separator reveal">Experiences</div>
+
+        <div class="timeline-block reveal">
+          <div class="timeline-content">
+            <h3>Freelance Editor</h3>
+            <p><strong>Type:</strong> Self-employed</p>
+            <p><strong>Role:</strong> Remote video editing and content polishing for clients</p>
+            <span class="timeline-date">Jul 2020 – 2021</span>
+          </div>
+        </div>
+
+        <div class="timeline-block reveal">
+          <div class="timeline-content">
+            <h3>Student Trainee – Internship</h3>
+            <p><strong>Company:</strong> Digital Arts Technology Training Center Inc.</p>
+            <p><strong>Skills Gained:</strong> Java Basics and Looping</p>
+            <p><strong>Experience:</strong> Learned Java basics and built a calculator app using NetBeans</p>
+            <span class="timeline-date">Apr – May 2024</span>
+          </div>
+        </div>
+
+        <div class="timeline-block reveal">
+          <div class="timeline-content">
+            <h3>Student Participant – Ateneo NSTP</h3>
+            <p><strong>Institution:</strong> Ateneo de Manila University</p>
+            <p><strong>Skills Gained:</strong> Advanced MySQL (DML, Joins) and Python (loops, file handling)</p>
+            <span class="timeline-date">Mar – Apr 2024</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== Projects Section ==== -->
+    <section id="projects-list" class="section reveal">
+      <div class="timeline-separator reveal">Projects</div>
+      <div class="projects-list">
+
+        <a href="https://www.figma.com/proto/3hrLGAWJG6sVgB401ISKnb/Medelink?node-id=1-2&starting-point-node-id=1%3A2" target="_blank" rel="noopener" class="project-box reveal">
+          <div class="project-thumb">
+            <img src="./assests/medilink.png" alt="Medilink project screenshot" loading="lazy">
+          </div>
+          <h3>Medilink</h3>
+          <p>UI/UX prototype Figma design for a health service app developed for a hackathon entry.</p>
+          <span class="project-link">View prototype &rarr;</span>
+        </a>
+
+        <a href="https://github.com/Liybie/Simple-Dental-Management-System/tree/main" target="_blank" rel="noopener" class="project-box reveal">
+          <div class="project-thumb">
+            <img src="./assests/dentassist.png" alt="DentAssist project screenshot" loading="lazy">
+          </div>
+          <h3>DentAssist</h3>
+          <p>A simple dental management system with patient tracking and appointment management developed by our group Xnovators.</p>
+          <span class="project-link">View on GitHub &rarr;</span>
+        </a>
+
+        <a href="https://liybie.github.io/TECHCORE/" target="_blank" rel="noopener" class="project-box reveal">
+          <div class="project-thumb">
+            <img src="./assests/techcore.png" alt="TechCore project screenshot" loading="lazy">
+          </div>
+          <h3>TechCore</h3>
+          <p>An informative simple website explaining the components of computer hardware.</p>
+          <span class="project-link">Visit site &rarr;</span>
+        </a>
+
+        <div class="project-box project-box--upcoming reveal" aria-disabled="true">
+          <div class="project-thumb">
+            <img src="./assests/titlecard.png" alt="Upcoming project placeholder" loading="lazy">
+          </div>
+          <h3>Upcoming Project</h3>
+          <p>This project is currently in development. More details coming soon.</p>
+          <span class="project-link project-link--muted">Coming soon</span>
+        </div>
+
+        <div class="project-box project-box--upcoming reveal" aria-disabled="true">
+          <div class="project-thumb">
+            <img src="./assests/titlecard.png" alt="Upcoming project placeholder" loading="lazy">
+          </div>
+          <h3>Upcoming Project</h3>
+          <p>This project is currently in development. More details coming soon.</p>
+          <span class="project-link project-link--muted">Coming soon</span>
+        </div>
+
+        <div class="project-box project-box--upcoming reveal" aria-disabled="true">
+          <div class="project-thumb">
+            <img src="./assests/titlecard.png" alt="Upcoming project placeholder" loading="lazy">
+          </div>
+          <h3>Upcoming Project</h3>
+          <p>This project is currently in development. More details coming soon.</p>
+          <span class="project-link project-link--muted">Coming soon</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==== Footer ==== -->
+    <footer class="footer">
+      <p>&copy; 2025 Liybie R. Paragatos. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <!-- ==== Back to Top Button ==== -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+  <!-- ====  JavaScript ==== -->
+  <script src="./js/index.js"></script>
+
+</body>
 </html>
